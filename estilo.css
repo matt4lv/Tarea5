@@ -1,0 +1,70 @@
+body{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    margin: 0;
+    margin-top: 100px;
+}
+.cabecera-fija{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: white;
+    display: flex;
+    justify-content:space-around;
+    align-items: center;
+    padding: 10px 5px;
+}
+.titulos h1{
+    margin: 0;
+}
+.titulos h2{
+    margin: 0;
+    margin-top: 5px;
+    font-size: 17px;
+}
+.titulos{
+    text-decoration: underline;
+}
+.enlaces-fijos{
+    display: flex;
+    gap: 30px;
+}
+.enlaces-fijos a{
+    text-decoration: none;
+    color: black;
+    padding: 10px;
+}
+.enlaces-fijos a:hover{
+    background-color: #5e5e5e;
+    border-radius: 10px;
+    color: white;
+    transform: scale(1.05);
+    transition: 0.4s;
+}
+.contenedor{
+    width: 70%;
+    margin:auto;
+    background-color: #e6e6e6;
+    padding: 20px;
+    border: 2px solid #ccc;
+}
+.contenido{
+    border: 2px solid #999;
+    padding: 8px;
+}
+.logo{
+    width: 150px;
+}
+section{
+    margin-bottom: 30px;
+}
+.texto{
+    font-size: 13px;
+    text-align: justify;
+    font-family: 'Courier New', Courier, monospace;
+    background-color: #5e5e5e3f;
+}
+h3{
+    color: blue;
+    text-decoration: underline;
+}
